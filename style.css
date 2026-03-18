@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background-color: rebeccapurple;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 60px;
+}
+
+.navbar ul li {
+    display: inline-block;
+    padding: 9px;
+    color: blue;
+}
+
+.navbar ul li:hover {
+    color: orange;
+}
+
+.navbar img {
+    width: 70px;
+}
+
+
+.header {
+    background-color: #FFFDF3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 70px;
+}
+
+.header h1 {
+    font-size: 50px;
+    color: #333;
+}
+
+.header p {
+    font-size: 20px;
+}
+
+.header img {
+    width: 300px;
+}
+
+/* RWD */
+
+@media (min-width:0px) and (max-width:480px) {
+    .navbar ul {
+        display: none;
+    }
+
+    .navbar {
+        padding: 5px 20px;
+    }
+
+    .navbar img {
+        width: 10%;
+    }
+}
+
+@media (min-width:481px) and (max-width:768px) {
+    .navbar ul {
+        display: none;
+    }
+
+    .navbar {
+        padding: 5px 20px;
+    }
+
+    .navbar img {
+        width: 10%;
+    }
+}
+
+@media (min-width:769px) and (max-width:1279px) {
+    .navbar ul {
+        display: flex;
+    }
+
+    .navbar {
+        padding: 10px 60px;
+    }
+
+    .navbar img {
+        width: 70px;
+    }
+
+    .menu-icon {
+        display: none;
+    }
+}
+
+@media (min-width:1280px) {
+    .navbar ul {
+        display: flex;
+    }
+
+    .navbar {
+        padding: 10px 60px;
+    }
+
+    .navbar img {
+        width: 70px;
+    }
+
+    .menu-icon {
+        display: none;
+    }
+}
+
+/* RWD-HEADER */
+
+@media (min-width:0px) and (max-width:480px) {
+    .header {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 30px 25px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .header p {
+        font-size: 10px;
+    }
+
+    .header img {
+        width: 100%;
+    }
+
+    .text {
+        width: 100%;
+    }
+}
+
+@media (min-width:481px) and (max-width:768px) {
+    .header {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 30px 25px;
+    }
+
+    .header h1 {
+        font-size: 35px;
+    }
+
+    .header p {
+        font-size: 15px;
+    }
+
+    .header img {
+        width: 100%;
+    }
+
+    .text {
+        width: 100%;
+    }
+}
+
+@media (min-width:769px) and (max-width:1279px) {
+    .header {
+        padding: 30px 25px;
+    }
+
+    .header h1 {
+        font-size: 40px;
+    }
+
+    .header p {
+        font-size: 18px;
+    }
+
+    .header img {
+        width: 100%;
+    }
+
+    .text {
+        width: 100%;
+    }
+}
